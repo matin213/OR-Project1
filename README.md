@@ -50,10 +50,9 @@ pip install -r requirements.txt
 ```bash
 python run_experiments.py --seed 391 --time-limit 60
 ```
-*(در صورت نیاز به تغییر پایه بذر، مقدار `--seed` را تغییر دهید.)*
+
 
 ### ۳. اجرای نوت‌بوک Jupyter
 ```bash
 jupyter nbconvert --to notebook --execute --inplace Project1_Optimal_Transportation.ipynb
 ```
-یا باز کردن مستقیم فایل `Project1_Optimal_Transportation.ipynb` در VS Code / JupyterLab.
