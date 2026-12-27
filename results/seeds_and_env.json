@@ -1,0 +1,28 @@
+{
+  "base_seed_q": 391,
+  "seeds": [
+    391,
+    392,
+    393,
+    394,
+    395
+  ],
+  "time_limit_s": 60.0,
+  "python_version": "3.13.5",
+  "numpy_version": "2.3.2",
+  "scipy_version": "1.18.1",
+  "cvxpy_version": "1.9.4",
+  "cvxpy_installed_solvers": [
+    "CLARABEL",
+    "SCS",
+    "SCIPY",
+    "HIGHS",
+    "OSQP"
+  ],
+  "cvxpy_reference_meta": {
+    "solver_name": "HIGHS",
+    "requested_solver": "HIGHS",
+    "installed_solvers": "['CLARABEL', 'SCS', 'SCIPY', 'HIGHS', 'OSQP']",
+    "solve_time_internal": "0.00022449999960372224"
+  }
+}
