@@ -1,7 +1,4 @@
-# پروژه ۱ تحقیق در عملیات: مسئله حمل‌ونقل بهینه (Optimal Transportation)
-
-**دانشگاه تهران — دانشکده فنی**  
-پیاده‌سازی کامل الگوریتم‌های حل مسئله حمل‌ونقل (روش سیمپلکس اصلاح‌شده با تجزیه LU، روش توزیع اصلاح‌شده گرافی MODI، و نسخه شتاب‌یافته MODI با قیمت‌گذاری جزئی دوری، کشف دور با LCA و به‌روزرسانی افزایشی زیردرخت)، همراه با راستی‌آزمایی مرجع (`CVXPY` / `HiGHS`)، تحلیل حساسیت، بررسی مقیاس‌پذیری و گزارش تحلیلی کامل.
+# پروژه 1 تحقیق در عملیات
 
 ---
 
@@ -9,14 +6,11 @@
 
 ```text
 .
-├── Project1.pdf                          # صورت مسئله پروژه
 ├── src/
 │   ├── __init__.py                       # خروجی‌های پکیج
 │   ├── model.py                          # مدل‌سازی LP استاندارد، مدل بحران تولید، معیارهای KKT و تولید داده تصادفی
 │   ├── initial_basis.py                  # روش گوشه شمال غربی (NWC)، کمترین هزینه (LCM) و راستی‌آزمایی درخت پوشا
 │   └── solvers.py                        # Revised Simplex (LU)، MODI گرافی، Accelerated MODI و CVXPY مرجع
-├── tests/
-│   └── test_solvers.py                   # تست‌های واحد و راستی‌آزمایی ریاضی بخش‌های B، C، D و E
 ├── results/
 │   ├── part_c_trace.csv                  # ردیابی گام‌به‌گام تکرارهای بخش C روی مسئله اسمی
 │   ├── part_d_degenerate_trace.csv       # ردیابی نمونه تباهیده با محور صفرطول (بخش D-d)
@@ -31,9 +25,7 @@
 │   ├── scalability_init_vs_opt.png       # مقایسه زمان مقداردهی اولیه و بهینه‌سازی در ابعاد 50 و 100
 │   └── operational_sensitivity.png       # نمودار هزینه کل بهینه J*(p) و میزان خرید خارجی بر حسب p
 ├── run_experiments.py                    # اسکریپت اصلی اجرای تمام آزمایش‌ها و تولید CSVها و نمودارها
-├── build_notebook.py                     # اسکریپت ساخت نوت‌بوک
 ├── Project1_Optimal_Transportation.ipynb # نوت‌بوک تکمیل‌شده و اجراشده (دارای خروجی کامل)
-├── report.md                             # گزارش کامل فارسی شامل تمام اثبات‌ها، جداول و تحلیل‌های بخش‌های A تا E
 ├── requirements.txt                      # نیازمندی‌های دقیق پایتون
 └── README.md                             # راهنمای اجرا و مستندات پروژه
 ```
@@ -54,18 +46,13 @@
 pip install -r requirements.txt
 ```
 
-### ۲. اجرای تست‌های واحد (Verification)
-```bash
-python -m unittest tests/test_solvers.py -v
-```
-
-### ۳. اجرای کامل آزمایش‌ها و بازتولید CSVها و نمودارها
+### ۲. اجرای کامل آزمایش‌ها و بازتولید CSVها و نمودارها
 ```bash
 python run_experiments.py --seed 391 --time-limit 60
 ```
 *(در صورت نیاز به تغییر پایه بذر، مقدار `--seed` را تغییر دهید.)*
 
-### ۴. اجرای نوت‌بوک Jupyter
+### ۳. اجرای نوت‌بوک Jupyter
 ```bash
 jupyter nbconvert --to notebook --execute --inplace Project1_Optimal_Transportation.ipynb
 ```
